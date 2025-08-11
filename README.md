@@ -33,7 +33,7 @@ A **real-time** chat application built using the **MERN stack (MongoDB, Express.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/StevenSriram/MERN_Chat.git
+git clone https://github.com/1324Akash/MERN_Chat.git
 cd MERN_Chat
 ```
 
@@ -98,6 +98,6 @@ This project is licensed under the **MIT License**.
 
 ## 👨‍💻 Author
 
-[StevenSriram](https://github.com/StevenSriram)
+[1324Akash](https://github.com/1324Akash/)
 
 💙 If you like this project, give it a ⭐ on GitHub! 🚀
